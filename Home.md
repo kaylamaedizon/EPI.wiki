@@ -1,3 +1,3 @@
 # Welcome to the EPI wiki!
 
-### EPI Systems is an online-based application for Euro Products, Inc.
+### __EPI Systems__ is an online-based application for Euro Products, Inc.
